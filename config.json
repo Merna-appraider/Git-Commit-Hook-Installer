@@ -1,0 +1,14 @@
+{
+  "glob_path": "D:\\test-repos",
+  "repositories": [
+    "KPI-Warehouse",
+    "asw-hvconf-CMS-src",
+    {
+      "name": "ddad",
+      "submodules": ["ddad-deployment", "ddad-domains"]
+    }
+  ],
+  "settings": {
+    "allowed_types": ["feat", "fix", "docs", "style", "refactor", "perf", "test", "chore", "revert"]
+  }
+}
